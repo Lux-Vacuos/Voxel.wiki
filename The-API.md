@@ -119,7 +119,7 @@ public class Main extends Mod {
 
 	@Override
 	public void postInit() {
-        API.registerBlock(grass.getID(), grass); //Register the block with an id
+       APIBlocks.registerBlock(grass.getID(), grass); //Register the block with an id
 	}
 
 	@Override
