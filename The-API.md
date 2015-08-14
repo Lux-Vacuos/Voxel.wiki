@@ -114,24 +114,21 @@ public class Main extends Mod {
 
 	@Override
 	public void init() {
-		System.out.println("jLharing");
         BlockResources.loadData(); //This loads all textures and models
 	}
 
 	@Override
 	public void postInit() {
-		System.out.println("jCout");
         API.registerBlock(grass.getID(), grass); //Register the block with an id
 	}
 
 	@Override
 	public void preInit() {
-		System.out.println("jPablo");
 	}
 
 	@Override
 	public String getName() {
-		return "JNames";
+		return "GrassMod";
 	}
 
 	@Override
