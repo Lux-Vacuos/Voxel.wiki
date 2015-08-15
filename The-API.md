@@ -17,7 +17,6 @@ public class Main extends Mod {
 
 	@Override
 	public void init() {
-		System.out.println("jLharing");
 	}
 
 	@Override
@@ -27,12 +26,11 @@ public class Main extends Mod {
 
 	@Override
 	public void preInit() {
-		System.out.println("jPablo");
 	}
 
 	@Override
 	public String getName() {
-		return "JNames";
+		return "TestMod";
 	}
 
 	@Override
