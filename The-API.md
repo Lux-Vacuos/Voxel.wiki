@@ -21,7 +21,6 @@ public class Main extends Mod {
 
 	@Override
 	public void postInit() {
-		System.out.println("jCout");
 	}
 
 	@Override
