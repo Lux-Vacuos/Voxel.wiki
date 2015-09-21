@@ -44,7 +44,7 @@ public class Loader extends Mod {
 `
 
 ## Mod
-En est aparte se lleva a cabo el registro del mod por parte del ModLoader para que pueda ejecutarse.
+En esta aparte se lleva a cabo el registro del mod por parte del ModLoader para que pueda ejecutarse.
 
 ## Pre Init
 Se usa para cargar cosas muy basicas como la configuracion del mod.
