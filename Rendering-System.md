@@ -8,7 +8,7 @@ For the GUI Voxel uses NanoVG, an antialiased 2D vector drawing library. The low
 
 This renderer only supports 3D elements to be renderer and uses a MultiPass Deferred Shading technique, this is called Rendering Pipeline which stores all the information about the render. Is composed of Image Passes which are shader code that modifies the image. After each image pass the result is stored inside a FBO and finally renders the final image to the screen.
 
-The Rendering Pipeline FBO uses 6 textures in a MTR (Multi Render Target) configuration: Diffuse, Position, Normals, Data0, Data1, Depth. Then with all the information the scene can be reconstructed in 2D space.
+The Rendering Pipeline FBO uses 6 textures in a MTR (Multi Render Target) configuration: Diffuse, Position, Normals, Data0, Data1, Depth. Then with all the information the scene can be reconstructed in 2D space, the performance is higher because only the visible pixels are shaded but has some disadvantages because only the visible information is available.
 
 ## 3D Renderers
 
