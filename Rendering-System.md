@@ -6,12 +6,11 @@ For the GUI Voxel uses NanoVG, an antialiased 2D vector drawing library. The low
 
 ## Deferred Renderer
 
-This renderer only supports 3D elements to be renderer and uses a MultiPass Deferred Shading technique, this is called Rendering Pipeline which stores all the information about the render. Is composed of Image Passes which are shader code that modifies the image. After each image pass the result is stored inside a FBO and finally renders the final image to the screen.
+This renderer only supports 3D elements to be renderer and uses a MultiPass Deferred Shading technique, this is called Rendering Pipeline which stores all the information about the render. It is composed of Image Passes which are shader code that modifies the image, after each image pass the result is stored inside a FBO and finally renders the final image to the screen.
 
-The Rendering Pipeline FBO uses 6 textures in a MTR (Multi Render Target) configuration: Diffuse, Position, Normals, Data0, Data1, Depth. Then with all the information the scene can be reconstructed in 2D space, the performance is higher because only the visible pixels are shaded but has some disadvantages because only the visible information is available.
+The Rendering Pipeline FBO uses 6 textures in a MTR (Multi Render Target) configuration: Diffuse, Position, Normals, PBR, Mask and Depth. Then with all the information the scene can be reconstructed in 2D space, the performance is higher because only the visible pixels are shaded but has some disadvantages because only the visible information is available.
 
 ## 3D Renderers
 
-All the elements that can be renderer uses a rendering system based on the type of object. Chunks uses the Tessellator, a high level renderer that allows to create 3D models on the fly, is the most complete renderer, supports Normal, Parallax and Specular mapping.
-
-Entities uses the EntityRenderer which renders the 3D model provided by the entity.
+All the elements that can be rendered uses a rendering system based on the type of object. Chunks uses the Tessellator, a high-level renderer that allows to create 3D models on the fly. Entities uses the EntityRenderer a fast shared-data renderer. Particles uses the ParticleRenderer, a instanced rendered that runs in forward shading.
+The 3D mesh renderers supports Diffuse textures, Normal Mapping and PBR, none of the renderers that run in deferred shading supports transparency.
