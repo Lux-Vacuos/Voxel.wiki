@@ -1,4 +1,4 @@
-I this page will be explained the rendering system used in Voxel.
+In this page will be explained the rendering systems used in Voxel.
 
 ## GUI
 
