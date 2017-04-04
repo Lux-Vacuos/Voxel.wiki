@@ -4,7 +4,7 @@ In this page will be explained the rendering systems used in Voxel.
 
 For the GUI Voxel uses NanoVG, an antialiased 2D vector drawing library. The low level code is stored in the NRendering class, this class has all the functions to draw stuff, from buttons to images. This methods are called by the high level UI system that handles all the positioning, user input, etc.
 
-On the top a Window Manager/Display Server(kind of) handles all the drawing using "Windows" like a real OS, each window is composed of components (Buttons, Images, Text, etc). The entire rendering is tied to this, if this breaks nothing can be viewed or interacted, that's because the actual game view is a full-screen-borderless window.
+On the top a Window Manager/Display Server(kind of) handles all the UI using "Windows" like a real OS, each window is composed of components (Buttons, Images, Text, etc). The entire rendering is tied to this, if this breaks nothing can be viewed or interacted, that's because the actual game view is a full-screen-borderless window.
 
 ## Deferred Renderer
 
